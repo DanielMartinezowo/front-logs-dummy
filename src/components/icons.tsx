@@ -13,4 +13,5 @@ export {
   Activity,
   Server,
   RefreshCw,
+  Menu,
 } from 'lucide-react';

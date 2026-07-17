@@ -34,7 +34,7 @@ const columns: Column<Log>[] = [
   {
     key: 'endpoint',
     header: 'Endpoint',
-    cellClassName: 'font-mono text-slate-300',
+    cellClassName: 'font-mono text-slate-300 min-w-[160px]',
     render: (log) => log.endpoint,
   },
   {
@@ -48,9 +48,10 @@ const columns: Column<Log>[] = [
   {
     key: 'service',
     header: 'Servicio',
-    cellClassName: 'whitespace-nowrap',
+    cellClassName: 'whitespace-nowrap hidden md:table-cell',
+    headerClassName: 'hidden md:table-cell',
     render: (log) => (
-      <span className='inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-slate-800 text-slate-300'>
+      <span className="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-slate-800 text-slate-300">
         {log.service}
       </span>
     ),
@@ -58,8 +59,8 @@ const columns: Column<Log>[] = [
   {
     key: 'duration',
     header: 'Duración',
-    cellClassName: 'whitespace-nowrap text-right',
-    headerClassName: 'text-right',
+    cellClassName: 'whitespace-nowrap text-right hidden md:table-cell',
+    headerClassName: 'text-right hidden md:table-cell',
     render: (log) => {
       const color =
         log.duration > 1000
@@ -73,7 +74,8 @@ const columns: Column<Log>[] = [
   {
     key: 'ip',
     header: 'IP',
-    cellClassName: 'whitespace-nowrap font-mono text-slate-500',
+    cellClassName: 'whitespace-nowrap font-mono text-slate-500 hidden lg:table-cell',
+    headerClassName: 'hidden lg:table-cell',
     render: (log) => log.ip,
   },
 ];
