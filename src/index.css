@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Colores personalizados para el tema oscuro */
+  --color-brand-bg: #0b0f19; /* Fondo oscuro profundo general */
+  --color-brand-sidebar: #0f172a; /* Fondo del menú lateral (slate-900) */
+  --color-brand-card: #111827; /* Fondo de las filas de la tabla / tarjetas */
+  --color-brand-border: #1e293b; /* Color para las divisiones/líneas */
+  --color-brand-accent: #0ea5e9; /* Azul cielo para links/botones activos (sky-500) */
+}
+
+/* Base de estilos globales */
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: #f8fafc;
+    font-family:
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      'Segoe UI',
+      Roboto,
+      sans-serif;
+  }
+}
