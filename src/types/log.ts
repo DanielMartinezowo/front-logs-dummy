@@ -1,3 +1,4 @@
+// Tipos compartidos para la entidad Log. Define la estructura de datos que maneja toda la app.
 export type HttpMethod = 'GET' | 'POST' | 'PUT' | 'PATCH' | 'DELETE';
 
 export type LogStatus = 'success' | 'error' | 'pending';

@@ -1,3 +1,4 @@
+// Re-export centralizado de todos los iconos de lucide-react usados en la app.
 export {
   LayoutDashboard,
   FileSpreadsheet,

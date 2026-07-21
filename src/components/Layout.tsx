@@ -1,3 +1,4 @@
+// Layout principal con sidebar colapsable. En mobile se oculta y se abre con el botón hamburguesa.
 import { useState } from 'react';
 import { Outlet } from 'react-router-dom';
 import { NavLinks } from './nav-links';

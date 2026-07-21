@@ -1,3 +1,4 @@
+// Genera 50 logs falsos con variedad de datos y simula un delay de 1.5s en la respuesta.
 import type { Log } from '../types/log';
 import { delay } from '../utils/delay';
 

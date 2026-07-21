@@ -1,3 +1,4 @@
+// Navegación del sidebar. Resalta la ruta activa y acepta un callback onNavigate para cerrar el menú en mobile.
 import { Link, useLocation } from 'react-router-dom';
 import { cn } from '../utils/cn';
 import { LayoutDashboard, FileSpreadsheet } from './icons';

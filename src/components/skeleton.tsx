@@ -1,3 +1,4 @@
+// Esqueletos de carga animados. Variantes: base, card, table row y table completa.
 import { cn } from '../utils/cn';
 
 interface SkeletonProps {

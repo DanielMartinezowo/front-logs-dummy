@@ -1,3 +1,4 @@
+// Configuración de columnas para mostrar Logs en la tabla genérica. Colores por método HTTP y status.
 import type { Log, HttpMethod, LogStatus } from '../types/log';
 import { cn } from '../utils/cn';
 import { Table, type Column } from './table';

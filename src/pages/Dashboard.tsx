@@ -1,3 +1,4 @@
+// Página de Dashboard (placeholder). Muestra el encabezado y esqueletos de tarjetas para métricas futuras.
 import { PageHeader } from '../components/page-header';
 import { SkeletonCard } from '../components/skeleton';
 

@@ -1,3 +1,4 @@
+// Utilidad para combinar clases de Tailwind sin conflictos (clsx + tailwind-merge).
 import { clsx, type ClassValue } from 'clsx';
 import { twMerge } from 'tailwind-merge';
 

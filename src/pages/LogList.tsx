@@ -1,3 +1,4 @@
+// Página de listado de logs. Obtiene datos con useLogs, muestra skeleton mientras carga y banner si hay error.
 import { PageHeader } from '../components/page-header';
 import { LogTable } from '../components/log-table';
 import { ErrorBanner } from '../components/error-banner';

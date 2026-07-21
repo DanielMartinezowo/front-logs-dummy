@@ -1,3 +1,4 @@
+// Banner de error reutilizable con mensaje y botón opcional para reintentar.
 import { AlertCircle, RefreshCw } from './icons';
 import { cn } from '../utils/cn';
 

@@ -1,3 +1,4 @@
+// Configuración de rutas: Dashboard (/) y LogList (/logs), ambas envueltas en el Layout.
 import { createBrowserRouter } from 'react-router-dom';
 import { Layout } from '../components/Layout';
 import { Dashboard } from '../pages/Dashboard';

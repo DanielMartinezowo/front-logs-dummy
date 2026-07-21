@@ -1,3 +1,4 @@
+// Encabezado reutilizable para páginas: título + descripción.
 interface PageHeaderProps {
   title?: string;
   description?: string;
